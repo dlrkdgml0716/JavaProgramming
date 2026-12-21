@@ -325,6 +325,7 @@
       <sourceFolder url="file://$MODULE_DIR$/SWEA/D3/계단의 보석/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/SWEA/D4/물류 창고의 상자/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/JOBDA/오목/1단계/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/JOBDA/오목/2단계/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
