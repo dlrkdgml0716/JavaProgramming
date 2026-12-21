@@ -328,6 +328,8 @@
       <sourceFolder url="file://$MODULE_DIR$/JOBDA/오목/2단계/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/JOBDA/오목/3단계/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/JOBDA/오목/4단계/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/JOBDA/달력/1단계/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/JOBDA/오목/5단계/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
