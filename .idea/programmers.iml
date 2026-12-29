@@ -343,6 +343,7 @@
       <sourceFolder url="file://$MODULE_DIR$/Level_2/2020 KAKAO BLIND RECRUITMENT 괄호 변환/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Level_2/2021 KAKAO BLIND RECRUITMENT 메뉴 리뉴얼/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Level_2/연습문제 미로 탈출/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Level_2/연습문제 연속된 부분 수열의 합/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
