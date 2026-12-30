@@ -347,6 +347,7 @@
       <sourceFolder url="file://$MODULE_DIR$/Level_2/월간 코드 챌린지 시즌2 2개 이하로 다른 비트/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Level_2/완전탐색 전력망을 둘로 나누기/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Level_2/연습문제 시소 짝꿍/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Level_2/연습문제 마법의 엘리베이터/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
